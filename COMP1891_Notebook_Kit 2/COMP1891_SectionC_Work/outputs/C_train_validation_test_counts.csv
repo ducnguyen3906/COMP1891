@@ -1,0 +1,7 @@
+class,train,validation,test
+angry,2550,450,250
+fear,2550,450,250
+happy,2550,450,250
+neutral,2550,450,250
+sad,2550,450,250
+surprise,2550,450,250

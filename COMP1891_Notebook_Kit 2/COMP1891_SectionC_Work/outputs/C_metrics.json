@@ -1,0 +1,20 @@
+{
+  "source": "FER2013 Kaggle msambare/fer2013",
+  "format": "imagefolder",
+  "seed": 42,
+  "classes": [
+    "angry",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "dropped_class": "disgust",
+  "n_train": 15300,
+  "n_val": 2700,
+  "n_test": 1500,
+  "best_validation_macro_f1": 0.5614506123631955,
+  "heldout_test_accuracy": 0.5586666666666666,
+  "heldout_test_macro_f1": 0.5516993352364193
+}
